@@ -4,4 +4,4 @@ Decidín basarme no seguinte modelo E-R:
 
 Do que obtiven o seguinte modelo relacional:
 
-![Modelo relacional](https://files.catbox.moe/jn6wqw.png)
+![Modelo relacional](https://files.catbox.moe/znewcp.png)
